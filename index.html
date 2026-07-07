@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 Not Found</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="crt"></div>
+<div id="browser">
+  <div id="titlebar">
+    <span id="title-text">404 Not Found — Navigator 3.04</span>
+    <span class="win-btns">
+      <span class="wb" id="wb-min">_</span><span class="wb" id="wb-max">□</span><span class="wb" id="wb-close">×</span>
+    </span>
+  </div>
+  <div id="toolbar">
+    <span class="tb-btn" id="btn-clues">线索<span id="clue-badge"></span></span>
+    <span class="tb-btn" id="btn-help">帮助</span>
+    <span class="tb-btn" id="btn-reset">重置进度</span>
+    <span class="tb-btn" id="btn-sound">声音：开</span>
+    <span id="addr-wrap">地址　<span id="addressbar"></span></span>
+  </div>
+  <div id="viewport">
+    <div id="page"></div>
+    <div id="stage-wrap">
+      <canvas id="stage" width="320" height="180"></canvas>
+      <div id="hotspots"></div>
+      <div id="caption"></div>
+    </div>
+    <div id="toast"></div>
+    <div id="overlay"></div>
+  </div>
+  <div id="statusbar">
+    <span id="objective"></span>
+    <span id="clock">02:17</span>
+  </div>
+</div>
+<script src="data.js"></script>
+<script src="audio.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
